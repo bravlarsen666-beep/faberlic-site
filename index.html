@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Faberlic — качество, которому доверяют</title>
+<title>Faberlic каталог — новинки, скидка 26% при регистрации у консультанта</title>
 <meta name="description" content="Каталог продукции Faberlic: новинки и акции, уход за кожей, макияж, парфюмерия, товары для дома. Регистрация со скидкой 20-26%, помощь консультанта.">
 <meta name="keywords" content="фаберлик, faberlic, каталог фаберлик, купить фаберлик, регистрация фаберлик, консультант фаберлик, новинки фаберлик, парфюм фаберлик, крем PDRN">
 <meta property="og:title" content="Faberlic — каталог, новинки и регистрация со скидкой">
@@ -117,6 +117,8 @@ footer a{color:var(--accent)}
   .nav-links.open{transform:translateY(0)}
   .burger{display:block}
 }
+.faq-grid{grid-template-columns:repeat(2,1fr)}
+@media(max-width:700px){.faq-grid{grid-template-columns:1fr}}
 @media(max-width:560px){.benefits,.grid{grid-template-columns:1fr}}
 </style>
 </head>
@@ -130,6 +132,7 @@ footer a{color:var(--accent)}
       <a href="#catalog">Каталог</a>
       <a href="#ref">Стать консультантом</a>
       <a href="#anketa">Анкета</a>
+      <a href="#faq">Вопросы</a>
       <a href="#feedback">Обратная связь</a>
     </div>
     <button class="burger" id="burger" aria-label="Меню">☰</button>
@@ -138,8 +141,8 @@ footer a{color:var(--accent)}
 
 <section class="hero" id="top">
   <div>
-    <h1>Красота и качество по честной цене — <em>Faberlic</em> рядом с вами</h1>
-    <p>Уходовая и декоративная косметика, парфюмерия и товары для дома от международного бренда. Заказывайте онлайн или станьте консультантом и зарабатывайте вместе с нами.</p>
+    <h1>Каталог Faberlic: купить косметику, парфюм и товары для дома со скидкой до 26%</h1>
+    <p>Новинки Faberlic с реальными ценами из актуального каталога: уходовая косметика (линейка PDRN), декоративная косметика, парфюмерия для женщин и мужчин, средства для дома. Зарегистрируйтесь у консультанта и получите постоянную скидку 26% на весь ассортимент, или станьте консультантом Faberlic и зарабатывайте вместе с нами.</p>
     <a class="btn" href="https://faberlic.com/ru/ru/catalog?sponsornumber=713066142" target="_blank" rel="noopener" onclick="trackRef()">Смотреть каталог →</a>
     <a class="btn btn-outline" href="https://faberlic.com/ru/ru/register?sponsornumber=713066142" target="_blank" rel="noopener" onclick="trackRef()" style="margin-left:10px">Реферальная ссылка</a>
   </div>
@@ -168,8 +171,8 @@ footer a{color:var(--accent)}
 </section>
 
 <section id="catalog">
-  <h2 class="sec-title">Новинки и акции Faberlic</h2>
-  <p class="sec-sub">Актуальные товары со скидками из официального каталога (обновлено 26.11.2026). Цены — с учётом скидки консультанта.</p>
+  <h2 class="sec-title">Новинки Faberlic — купить в каталоге со скидкой</h2>
+  <p class="sec-sub">Актуальные товары со скидками из официального каталога Faberlic (обновлено 26.11.2026): кремы PDRN, парфюмерия Primo Bacio и Festa Di Vita, зимняя серия I Love Winter и Zima. Цены — с учётом скидки консультанта 26%.</p>
   <div class="filters" id="filters">
     <button class="chip active" data-f="all">Все</button>
     <button class="chip" data-f="уход">Уход за кожей</button>
@@ -183,8 +186,8 @@ footer a{color:var(--accent)}
 <section id="ref">
   <div class="ref-band">
     <div>
-      <h2>Станьте консультантом Faberlic</h2>
-      <p>Зарабатывайте на продажах продукции, которую сами любите. Бесплатное обучение, персональный кабинет, поддержка команды на каждом шаге.</p>
+      <h2>Как зарегистрироваться в Faberlic и получить скидку 26%</h2>
+      <p>Зарегистрируйтесь по ссылке консультанта — это бесплатно и занимает 3 минуты. Получите постоянную скидку 26% на всю продукцию Faberlic, доступ к закрытым акциям и новинкам каталога раньше других. А если хотите зарабатывать — станьте консультантом Faberlic: бесплатное обучение, персональный кабинет, поддержка команды на каждом шаге.</p>
       <a class="btn" href="https://faberlic.com/ru/ru/register?sponsornumber=713066142" target="_blank" rel="noopener" onclick="trackRef()">Заполнить анкету регистрации →</a>
     </div>
     <div class="ref-code">
@@ -210,6 +213,17 @@ footer a{color:var(--accent)}
         <li>3️⃣ Получите номер консультанта и скидку 20–26%</li>
       </ul>
     </div>
+  </div>
+</section>
+
+<section id="faq">
+  <h2 class="sec-title">Частые вопросы о Faberlic</h2>
+  <p class="sec-sub">Коротко о главном: скидки, регистрация и заказ продукции.</p>
+  <div class="benefits faq-grid">
+    <div class="benefit"><h4>Как купить Faberlic со скидкой 26%?</h4><p>Зарегистрируйтесь бесплатно по ссылке консультанта на этой странице — скидка применится автоматически ко всем заказам в личном кабинете Faberlic.</p></div>
+    <div class="benefit"><h4>Что даёт регистрация в Faberlic?</h4><p>Постоянную скидку 20–26% на весь каталог, участие в акциях и подарках для новых покупателей, доставку в пункты выдачи по всей стране.</p></div>
+    <div class="benefit"><h4>Сколько стоит регистрация?</h4><p>Регистрация бесплатна и занимает около 3 минут — нужны только имя, телефон и e-mail. Никаких обязательств и взносов.</p></div>
+    <div class="benefit"><h4>Можно ли заказать без регистрации?</h4><p>Да, любой товар из каталога можно оформить как гость, но со скидкой 26% выгоднее зарегистрироваться — это бесплатно.</p></div>
   </div>
 </section>
 
@@ -271,7 +285,7 @@ const grid=document.getElementById('grid');
 function render(f){
  grid.innerHTML=PRODUCTS.filter(x=>f==='all'||x.c===f).map(x=>`
   <div class="card">
-    <div class="img">${x.img?`<img src="${x.img}" alt="${x.t}" loading="lazy" style="max-height:150px;object-fit:contain">`:x.e}</div>
+    <div class="img">${x.img?`<img src="${x.img}" alt="" loading="lazy" style="max-height:150px;object-fit:contain" onerror="this.parentNode.textContent='🛍️';this.parentNode.style.fontSize='64px'">`:(x.e||'🛍️')}</div>
     <div class="body">
       <span class="cat">${x.c}</span>
       <h4>${x.t}</h4>
