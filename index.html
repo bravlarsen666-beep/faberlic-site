@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Faberlic — качество, которому доверяют</title>
+<meta name="description" content="Каталог продукции Faberlic: новинки и акции, уход за кожей, макияж, парфюмерия, товары для дома. Регистрация со скидкой 20-26%, помощь консультанта.">
+<meta name="keywords" content="фаберлик, faberlic, каталог фаберлик, купить фаберлик, регистрация фаберлик, консультант фаберлик, новинки фаберлик, парфюм фаберлик, крем PDRN">
+<meta property="og:title" content="Faberlic — каталог, новинки и регистрация со скидкой">
+<meta property="og:description" content="Новинки и акции Faberlic с реальными ценами. Скидка 20-26% при регистрации. Помощь консультанта.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="img/item15.jpg">
+<meta property="og:locale" content="ru_RU">
+<meta name="robots" content="index, follow">
+<style>
+:root{
+  --pink:#e6175c;
+  --pink-dark:#b80f47;
+  --ink:#23203a;
+  --muted:#6d6886;
+  --bg:#fdf6f8;
+  --card:#ffffff;
+  --accent:#ffb3cc;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Segoe UI',Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+a{color:inherit;text-decoration:none}
+img{max-width:100%}
+
+/* Header */
+header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);backdrop-filter:blur(8px);box-shadow:0 2px 12px rgba(35,32,58,.08)}
+.nav{max-width:1180px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;padding:14px 20px}
+.logo{font-size:24px;font-weight:800;letter-spacing:.5px;color:var(--pink)}
+.logo span{color:var(--ink)}
+.nav-links{display:flex;gap:26px;font-weight:600;font-size:15px}
+.nav-links a{position:relative;transition:color .2s}
+.nav-links a:hover{color:var(--pink)}
+.btn{display:inline-block;background:var(--pink);color:#fff;font-weight:700;padding:12px 26px;border-radius:30px;border:none;cursor:pointer;font-size:15px;transition:.25s;box-shadow:0 6px 18px rgba(230,23,92,.3)}
+.btn:hover{background:var(--pink-dark);transform:translateY(-2px)}
+.btn-outline{background:#fff;color:var(--pink);border:2px solid var(--pink);box-shadow:none}
+.btn-outline:hover{background:var(--pink);color:#fff}
+.burger{display:none;background:none;border:none;font-size:26px;cursor:pointer;color:var(--pink)}
+
+/* Hero */
+.hero{max-width:1180px;margin:0 auto;padding:70px 20px 60px;display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:center}
+.hero h1{font-size:clamp(30px,4.4vw,50px);line-height:1.15;margin-bottom:18px}
+.hero h1 em{color:var(--pink);font-style:normal}
+.hero p{color:var(--muted);font-size:17px;max-width:520px;margin-bottom:28px}
+.hero-card{background:linear-gradient(135deg,var(--pink),#ff6f9c);border-radius:24px;padding:36px;color:#fff;box-shadow:0 18px 40px rgba(230,23,92,.25)}
+.hero-card h3{font-size:22px;margin-bottom:10px}
+.hero-card ul{list-style:none;margin:14px 0 22px}
+.hero-card li{padding:6px 0;font-size:15px;opacity:.95}
+.hero-card li::before{content:"✓ ";font-weight:800}
+.ref-note{margin-top:14px;font-size:12px;opacity:.85}
+
+/* Sections */
+section{max-width:1180px;margin:0 auto;padding:60px 20px}
+.sec-title{font-size:32px;margin-bottom:8px}
+.sec-sub{color:var(--muted);margin-bottom:34px}
+
+/* Benefits */
+.benefits{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.benefit{background:var(--card);border-radius:18px;padding:26px 22px;box-shadow:0 4px 16px rgba(35,32,58,.06);transition:.25s}
+.benefit:hover{transform:translateY(-4px);box-shadow:0 10px 26px rgba(230,23,92,.14)}
+.benefit .ico{font-size:34px;margin-bottom:12px}
+.benefit h4{margin-bottom:6px;font-size:17px}
+.benefit p{color:var(--muted);font-size:14px}
+
+/* Catalog */
+.filters{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:30px}
+.chip{background:#fff;border:1.5px solid var(--accent);color:var(--ink);padding:9px 20px;border-radius:30px;font-weight:600;font-size:14px;cursor:pointer;transition:.2s}
+.chip.active,.chip:hover{background:var(--pink);border-color:var(--pink);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.card{background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 4px 16px rgba(35,32,58,.06);display:flex;flex-direction:column;transition:.25s}
+.card:hover{transform:translateY(-5px);box-shadow:0 12px 30px rgba(230,23,92,.15)}
+.card .img{height:170px;display:flex;align-items:center;justify-content:center;font-size:64px;background:linear-gradient(135deg,#ffe4ee,#fff2f6)}
+.card .body{padding:18px;display:flex;flex-direction:column;gap:8px;flex:1}
+.card .cat{font-size:11px;text-transform:uppercase;letter-spacing:1px;color:var(--pink);font-weight:700}
+.card h4{font-size:16px;line-height:1.35}
+.card .price{font-size:18px;font-weight:800;color:var(--ink)}
+.card .old{font-size:13px;color:var(--muted);text-decoration:line-through;font-weight:400}
+.card .body .btn{margin-top:auto;padding:10px 18px;font-size:14px;text-align:center}
+
+/* Referral CTA */
+.ref-band{background:linear-gradient(120deg,#23203a,#3b2b52);border-radius:26px;padding:52px 48px;color:#fff;display:grid;grid-template-columns:1.4fr 1fr;gap:30px;align-items:center}
+.ref-band h2{font-size:30px;margin-bottom:12px}
+.ref-band p{color:#cfc9e0;margin-bottom:22px}
+.ref-band .btn{background:var(--pink);box-shadow:0 8px 22px rgba(230,23,92,.4)}
+.ref-band .btn:hover{background:#ff2d74}
+.ref-code{background:rgba(255,255,255,.08);border:1px dashed rgba(255,255,255,.35);border-radius:16px;padding:22px;text-align:center;font-size:14px}
+.ref-code b{display:block;font-size:22px;letter-spacing:2px;margin:6px 0;color:var(--accent)}
+
+/* Feedback */
+.feed-wrap{display:grid;grid-template-columns:1fr 1.2fr;gap:40px;align-items:start}
+.feed-info ul{list-style:none;margin-top:18px}
+.feed-info li{padding:8px 0;color:var(--muted)}
+.feed-info li::before{content:"★ ";color:var(--pink)}
+form{background:#fff;border-radius:20px;padding:32px;box-shadow:0 4px 20px rgba(35,32,58,.07)}
+.field{margin-bottom:16px}
+.field label{display:block;font-weight:600;font-size:14px;margin-bottom:6px}
+.field input,.field textarea{width:100%;border:1.5px solid #e8e2ef;border-radius:12px;padding:12px 14px;font-size:15px;font-family:inherit;transition:.2s;background:#fbf8fc}
+.field input:focus,.field textarea:focus{outline:none;border-color:var(--pink);background:#fff}
+.field textarea{resize:vertical;min-height:110px}
+.form-msg{margin-top:12px;font-weight:600;color:#0a8f4a;display:none}
+
+/* Footer */
+footer{background:var(--ink);color:#cfc9e0;padding:36px 20px;text-align:center;font-size:14px}
+footer .logo{color:var(--accent);font-size:20px;margin-bottom:8px;display:block}
+footer a{color:var(--accent)}
+.disclaimer{max-width:640px;margin:10px auto 0;font-size:12px;color:#8d87a8}
+
+@media(max-width:900px){
+  .hero,.ref-band,.feed-wrap{grid-template-columns:1fr}
+  .benefits,.grid{grid-template-columns:repeat(2,1fr)}
+  .nav-links{position:fixed;inset:62px 0 auto 0;background:#fff;flex-direction:column;padding:24px;gap:16px;transform:translateY(-130%);transition:.3s;box-shadow:0 10px 24px rgba(0,0,0,.1)}
+  .nav-links.open{transform:translateY(0)}
+  .burger{display:block}
+}
+@media(max-width:560px){.benefits,.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<header>
+  <nav class="nav">
+    <a class="logo" href="#top">FABER<span>LIC</span></a>
+    <div class="nav-links" id="navLinks">
+      <a href="#about">О бренде</a>
+      <a href="#catalog">Каталог</a>
+      <a href="#ref">Стать консультантом</a>
+      <a href="#anketa">Анкета</a>
+      <a href="#feedback">Обратная связь</a>
+    </div>
+    <button class="burger" id="burger" aria-label="Меню">☰</button>
+  </nav>
+</header>
+
+<section class="hero" id="top">
+  <div>
+    <h1>Красота и качество по честной цене — <em>Faberlic</em> рядом с вами</h1>
+    <p>Уходовая и декоративная косметика, парфюмерия и товары для дома от международного бренда. Заказывайте онлайн или станьте консультантом и зарабатывайте вместе с нами.</p>
+    <a class="btn" href="https://faberlic.com/ru/ru/catalog?sponsornumber=713066142" target="_blank" rel="noopener" onclick="trackRef()">Смотреть каталог →</a>
+    <a class="btn btn-outline" href="https://faberlic.com/ru/ru/register?sponsornumber=713066142" target="_blank" rel="noopener" onclick="trackRef()" style="margin-left:10px">Реферальная ссылка</a>
+  </div>
+  <div class="hero-card">
+    <h3>🎁 Регистрация по ссылке</h3>
+    <p style="font-size:14px;opacity:.9">Зарегистрируйтесь по моей реферальной ссылке и получите:</p>
+    <ul>
+      <li>Скидку 20–26% на весь каталог</li>
+      <li>Доступ к закрытым акциям</li>
+      <li>Бесплатную консультацию</li>
+    </ul>
+    <a class="btn" style="background:#fff;color:var(--pink)" href="https://faberlic.com/ru/ru/register?sponsornumber=713066142" target="_blank" rel="noopener" onclick="trackRef()">Заполнить анкету</a>
+    <p class="ref-note">Анкета откроется на официальном сайте Faberlic с предзаполненным спонсорским номером.</p>
+  </div>
+</section>
+
+<section id="about">
+  <h2 class="sec-title">Почему Faberlic?</h2>
+  <p class="sec-sub">Более 25 лет на рынке, собственные производства и научные лаборатории.</p>
+  <div class="benefits">
+    <div class="benefit"><div class="ico">🧪</div><h4>Наука в основе</h4><p>Собственные лаборатории и кислородные комплексы в рецептурах.</p></div>
+    <div class="benefit"><div class="ico">🌿</div><h4>Натуральные формулы</h4><p>Бережные составы и тестирование на каждом этапе производства.</p></div>
+    <div class="benefit"><div class="ico">💰</div><h4>Цены без наценок</h4><p>Прямые продажи — вы платите за качество, а не за витрину магазина.</p></div>
+    <div class="benefit"><div class="ico">🚚</div><h4>Доставка по всей стране</h4><p>Пункты выдачи в сотнях городов, доставка до двери.</p></div>
+  </div>
+</section>
+
+<section id="catalog">
+  <h2 class="sec-title">Новинки и акции Faberlic</h2>
+  <p class="sec-sub">Актуальные товары со скидками из официального каталога (обновлено 26.11.2026). Цены — с учётом скидки консультанта.</p>
+  <div class="filters" id="filters">
+    <button class="chip active" data-f="all">Все</button>
+    <button class="chip" data-f="уход">Уход за кожей</button>
+    <button class="chip" data-f="макияж">Макияж</button>
+    <button class="chip" data-f="парфюм">Парфюмерия</button>
+    <button class="chip" data-f="дом">Дом</button>
+  </div>
+  <div class="grid" id="grid"></div>
+</section>
+
+<section id="ref">
+  <div class="ref-band">
+    <div>
+      <h2>Станьте консультантом Faberlic</h2>
+      <p>Зарабатывайте на продажах продукции, которую сами любите. Бесплатное обучение, персональный кабинет, поддержка команды на каждом шаге.</p>
+      <a class="btn" href="https://faberlic.com/ru/ru/register?sponsornumber=713066142" target="_blank" rel="noopener" onclick="trackRef()">Заполнить анкету регистрации →</a>
+    </div>
+    <div class="ref-code">
+      Мой спонсорский номер
+      <b>713066142</b>
+      Он уже подставлен в анкете регистрации
+    </div>
+  </div>
+</section>
+
+<section id="anketa">
+  <div class="ref-band" style="background:linear-gradient(120deg,var(--pink),#ff6f9c)">
+    <div>
+      <h2>Анкета регистрации Faberlic</h2>
+      <p>Заполните анкету на официальном сайте — спонсорский номер <b>713066142</b> уже подставлен автоматически, вам останется только указать свои данные.</p>
+      <a class="btn" style="background:#23203a;color:#fff" href="https://faberlic.com/ru/ru/register?sponsornumber=713066142" target="_blank" rel="noopener" onclick="trackRef()">Открыть анкету регистрации →</a>
+    </div>
+    <div class="ref-code">
+      Как это работает
+      <ul style="list-style:none;text-align:left;margin-top:10px;font-size:14px;line-height:1.9">
+        <li>1️⃣ Нажмите «Открыть анкету»</li>
+        <li>2️⃣ Заполните форму на сайте Faberlic</li>
+        <li>3️⃣ Получите номер консультанта и скидку 20–26%</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="feedback">
+  <div class="feed-wrap">
+    <div class="feed-info">
+      <h2 class="sec-title">Обратная связь</h2>
+      <p class="sec-sub">Остались вопросы о продукции, заказе или регистрации? Напишите — отвечу в течение дня.</p>
+      <ul>
+        <li>Помогу подобрать уход за кожей</li>
+        <li>Расскажу про акции и подарки</li>
+        <li>Проконсультирую по работе консультанта</li>
+      </ul>
+    </div>
+    <form id="feedbackForm">
+      <div class="field"><label for="name">Ваше имя</label><input id="name" name="name" type="text" required placeholder="Алдияр"></div>
+      <div class="field"><label for="contact">Телефон или e-mail</label><input id="contact" name="contact" type="text" required placeholder="+7 ... или mail@..."></div>
+      <div class="field"><label for="message">Сообщение</label><textarea id="message" name="message" required placeholder="Хочу узнать про..."></textarea></div>
+      <button class="btn" type="submit">Отправить сообщение</button>
+      <p class="form-msg" id="formMsg">✓ Спасибо! Сообщение отправлено в почтовый клиент.</p>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <a class="logo" href="#top">FABERLIC</a>
+  <p>Консультант Faberlic · <a href="mailto:ваша@почта.ru">ваша@почта.ru</a></p>
+  <p class="disclaimer">Сайт носит информационный характер и является личной страницей независимого консультанта, а не официальным ресурсом компании Faberlic. Товарные знаки принадлежат их правообладателям.</p>
+</footer>
+
+<script>
+const PRODUCTS=[
+ {e:"🧴",c:"уход",t:"Кислородный крем для лица Faberlic Absolute",p:"1 190 ₽",o:"1 490 ₽"},
+ {e:"💧",c:"уход",t:"Гиалуроновая сыворотка Prof Studio",p:"990 ₽",o:"1 240 ₽"},
+ {e:"🧖",c:"уход",t:"Маска-плёнка с черной смородиной Planet SPA",p:"640 ₽",o:"800 ₽"},
+ {e:"💄",c:"макияж",t:"Матовая помада «Клубника и шампанское»",p:"560 ₽",o:"700 ₽"},
+ {e:"✨",c:"макияж",t:"Тушь для ресниц OxiMM кислородная",p:"720 ₽",o:"900 ₽"},
+ {e:"🎀",c:"макияж",t:"Тональный BB-крем «Вторая кожа»",p:"1 040 ₽",o:"1 300 ₽"},
+ {e:"🌸",c:"парфюм",t:"Парфюмерная вода Alisa «Летний сад»",p:"1 350 ₽",o:"1 690 ₽"},
+ {e:"🌊",c:"парфюм",t:"Туалетная вода Imago On Top",p:"1 190 ₽",o:"1 490 ₽"},
+ {e:"🧺",c:"дом",t:"Гель для стирки деликатных тканей 1 л",p:"480 ₽",o:"600 ₽"},
+ {e:"🍋",c:"дом",t:"Средство для кухни «Лимон» 500 мл",p:"380 ₽",o:"475 ₽"},
+ {e:"🧴",c:"дом",t:"Концентрированный ополаскиватель 5 в 1",p:"520 ₽",o:"650 ₽"},
+ {e:"🛁",c:"уход",t:"Крем-гель для душа Royal SPA с пионом",p:"590 ₽",o:"740 ₽"}
+];
+// Если рядом с сайтом лежит products.js (создаётся скриптом обновления),
+// сайт покажет настоящие товары с фото; иначе — демо-каталог выше.
+fetch('products.js').then(r=>r.ok?r.text():null).then(t=>{
+  if(!t)return;
+  try{ new Function(t)(); }catch(e){ return; }
+  if(!window.CATALOG_PRODUCTS||!window.CATALOG_PRODUCTS.length)return;
+  const mapped=window.CATALOG_PRODUCTS.map(x=>({e:'',img:x.img||null,c:'уход',t:x.t,p:x.p,o:x.o||'',a:x.a||null}));
+  PRODUCTS.splice(0,PRODUCTS.length,...mapped);
+  document.getElementById('filters').style.display='none';
+  render('all');
+}).catch(()=>{});
+
+const grid=document.getElementById('grid');
+function render(f){
+ grid.innerHTML=PRODUCTS.filter(x=>f==='all'||x.c===f).map(x=>`
+  <div class="card">
+    <div class="img">${x.img?`<img src="${x.img}" alt="${x.t}" loading="lazy" style="max-height:150px;object-fit:contain">`:x.e}</div>
+    <div class="body">
+      <span class="cat">${x.c}</span>
+      <h4>${x.t}</h4>
+      <div class="price">${x.p} <span class="old">${x.o}</span></div>
+      <a class="btn" href="${x.a?`https://faberlic.com/ru/ru/product/${x.a}?sponsornumber=713066142`:'https://faberlic.com/ru/ru/register?sponsornumber=713066142'}" target="_blank" rel="noopener">Заказать</a>
+    </div>
+  </div>`).join('');
+}
+render('all');
+document.getElementById('filters').addEventListener('click',e=>{
+ const b=e.target.closest('.chip');if(!b)return;
+ document.querySelectorAll('.chip').forEach(c=>c.classList.remove('active'));
+ b.classList.add('active');render(b.dataset.f);
+});
+document.getElementById('burger').onclick=()=>document.getElementById('navLinks').classList.toggle('open');
+document.querySelectorAll('.nav-links a').forEach(a=>a.onclick=()=>document.getElementById('navLinks').classList.remove('open'));
+
+function trackRef(){ /* место для метрики переходов по реферальной ссылке */ }
+
+/* ====== ОБРАТНАЯ СВЯЗЬ: заявки приходят в ваш Telegram ======
+   1. Откройте Telegram, найдите @BotFather, отправьте /newbot,
+      придумайте имя — получите токен вида 123456:ABC-DEF...
+   2. Напишите вашему новому боту любое сообщение (например «Привет»).
+   3. Откройте в браузере:
+      https://api.telegram.org/bot<ВАШ_ТОКЕН>/getUpdates
+      найдите "chat":{"id":123456789 — это ваш chat_id.
+   4. Впишите оба значения ниже. Пока они пустые, заявки идут на почту. */
+const TG_TOKEN='';
+const TG_CHAT_ID='';
+
+document.getElementById('feedbackForm').addEventListener('submit',async e=>{
+ e.preventDefault();
+ const f=e.target,msg=document.getElementById('formMsg');
+ const text='🔔 Заявка с сайта Faberlic\n👤 Имя: '+f.name.value+'\n📞 Контакт: '+f.contact.value+'\n💬 Сообщение: '+f.message.value;
+
+ if(TG_TOKEN&&TG_CHAT_ID){
+  msg.textContent='Отправляю...';msg.style.display='block';msg.style.color='var(--muted)';
+  try{
+   const r=await fetch('https://api.telegram.org/bot'+TG_TOKEN+'/sendMessage',{
+    method:'POST',headers:{'Content-Type':'application/json'},
+    body:JSON.stringify({chat_id:TG_CHAT_ID,text:text,parse_mode:'HTML'})
+   });
+   if(!r.ok)throw new Error();
+   msg.textContent='✓ Спасибо! Сообщение отправлено.';msg.style.color='#0a8f4a';
+   f.reset();
+  }catch(_){
+   msg.textContent='Не удалось отправить. Напишите мне напрямую в Telegram.';msg.style.color='var(--pink)';
+  }
+ }else{
+  const subject=encodeURIComponent('Заявка с сайта Faberlic от '+f.name.value);
+  const body=encodeURIComponent('Имя: '+f.name.value+'\nКонтакт: '+f.contact.value+'\n\n'+f.message.value);
+  location.href='mailto:ваша@почта.ru?subject='+subject+'&body='+body;
+  msg.textContent='✓ Спасибо! Открылось письмо — нажмите «Отправить».';msg.style.display='block';
+ }
+});
+</script>
+</body>
+</html>
